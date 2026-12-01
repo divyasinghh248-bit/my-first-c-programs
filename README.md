@@ -15,39 +15,28 @@ C Programming
 ## Author
 Divya Singh
 
-Prime Number Program in C
+# Prime Number Program in C
 
-Description
-
+## Description
 This program checks whether a given number is Prime or Not Prime.
 
-What is a Prime Number?
-
+## What is a Prime Number?
 A Prime Number is divisible only by 1 and itself.
-
 Examples: 2, 3, 5, 7, 11, 13.
 
-Concepts Used
-
+## Concepts Used
 - Variables
 - For Loop
 - If-Else Statement
 - Modulus Operator (%)
 
 Sample Output
-
 Enter a number: 7
-
 Prime Number
-
 Language
-
 C Programming
-
 File Name
-
 Prime.c
 
-Author
-
+## Author
 Divya Singh
