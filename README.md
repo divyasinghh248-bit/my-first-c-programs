@@ -1,3 +1,32 @@
+## Hello World in C
+
+## About
+This is my first C programming project. I created this program as a beginner to learn the basics of C programming.
+
+## Program
+This program prints Hello, World! on the screen.
+Source Code
+
+#include <stdio.h>
+int main() {
+    printf("Hello, World!");
+    return 0;
+}
+
+## Output
+Hello, World!
+
+## Concepts Used
+- Basic C Programming
+- Header File ("stdio.h")
+- Main Function
+- Printf Statement
+
+## Author
+Divya Singh
+
+BCA 1st Year Student
+Learning C Programming 🚀
 
 # Even Odd Program in C
 
