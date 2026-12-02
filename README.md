@@ -85,3 +85,19 @@ Output: 120
 
 ## Author
 Divya Singh
+
+# Armstrong Number in C
+
+## Description
+This program checks whether a number
+is an Armstrong number or not.
+
+## Language
+C Programming
+
+## Example
+Input: 153
+Output: Armstrong Number
+
+## Author
+Divya Singh
