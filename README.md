@@ -69,3 +69,19 @@ Prime.c
 
 ## Author
 Divya Singh
+
+# Factorial Number in C
+
+## Description
+This project is a C program
+to calculate the factorial of a number.
+
+## Language
+C Programming
+
+## Example
+Input: 5
+Output: 120
+
+## Author
+Divya Singh
