@@ -101,3 +101,18 @@ Output: Armstrong Number
 
 ## Author
 Divya Singh
+
+# Fibonacci Series in C
+
+## Description
+C program to generate Fibonacci series.
+
+## Language
+C Programming
+
+## Example
+Input: 10
+Output: 0 1 1 2 3 5 8 13 21 34
+
+## Author
+Divya Singh
